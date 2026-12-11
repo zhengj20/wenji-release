@@ -42,7 +42,7 @@ Windows 10 / 11，仅 64 位。解压即用，不需要安装，也不需要管�
 Get-FileHash .\Wenji-Commercial-windows-x64.zip -Algorithm SHA256
 ```
 
-得到的那一串应当与 Release 页面上写的 `sha256` 完全一致。当前 `v0.3.116` 的包是 `7fd994754630050e4749704f485b50cce72a3ef82768920548b4e6d55b6d8e05`。
+得到的那一串应当与 Release 页面上写的 `sha256` 完全一致。当前 `v0.3.116.1` 的包是 `e9293e83a6a2a2dbdda204dff4f2e2ed062e370f36578aa543e8d87f541c32d0`。
 
 国内直连较慢时，可以把下载链接整个贴到 `https://gh-proxy.com/` 后面当前缀使用。
 
