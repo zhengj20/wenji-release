@@ -32,7 +32,7 @@ Windows 10 / 11，仅 64 位。解压即用，不需要安装，也不需要管�
 
 | 文件 | 大小 | 说明 |
 | --- | --- | --- |
-| `Wenji-Commercial-windows-x64.zip` | 约 547 MB | 便携版，解压后运行里面的 `Wenji.exe` |
+| `Wenji-Commercial-windows-x64.zip` | 约 563 MB | 便携版，解压后运行里面的 `Wenji.exe` |
 
 **最新版本的下载入口在 [Releases](https://github.com/zhengj20/wenji-release/releases)。** 压缩包里没有外层文件夹：先新建一个文件夹（比如 `Wenji`）再往里解压，否则会散出近千个文件。
 
@@ -42,7 +42,7 @@ Windows 10 / 11，仅 64 位。解压即用，不需要安装，也不需要管�
 Get-FileHash .\Wenji-Commercial-windows-x64.zip -Algorithm SHA256
 ```
 
-得到的那一串应当与 Release 页面上写的 `sha256` 完全一致。当前 `v0.3.120` 的包是 `1cb6a8051b44cce55678f49b10ec6fca0e921142cd2b11e031ce3ac90dec4036`。
+得到的那一串应当与 Release 页面上写的 `sha256` 完全一致。当前 `v0.3.126` 的包是 `08ce0c3a142766d247fd2bdb4ff208f0e087137ecc5abf7e66bf16ef476305f2`。
 
 国内直连较慢时，可以把下载链接整个贴到 `https://gh-proxy.com/` 后面当前缀使用。
 
